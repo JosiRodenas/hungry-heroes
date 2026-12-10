@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Todas las recetas · Hungry Heroes</title>
+<link rel="icon" href="img/corazon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="todas">
+<div class="ventana">
+  <header class="barra">
+    <div class="vidas" aria-hidden="true"><img src="img/corazon.svg" alt=""><img src="img/corazon.svg" alt=""><img src="img/corazon-vacio.svg" alt=""></div>
+    <nav aria-label="Principal">
+      <a href="index.html">Inicio</a>
+      <a href="recetas.html" aria-current="page">Recetas</a>
+      <a href="sobre-nosotros.html">Sobre nosotros</a>
+      <button id="mute" type="button" aria-label="Silenciar">🔊</button>
+    </nav>
+  </header>
+  <main class="papel">
+    <section class="perfil">
+      <img src="img/avatar_juanfran.png" alt="Avatar de JuanFran" width="128" height="128">
+      <img src="img/avatar_josi.png" alt="Avatar de Josi" width="128" height="128">
+      <div><h1>Todas las recetas</h1><p>El recetario completo de los dos jugadores.</p></div>
+    </section>
+    <div class="rejilla">
+      <a class="receta jf" href="recetas/juanfran-tortilla-de-patatas.html" data-sonido>
+        <span class="etiqueta">P1 · JuanFran</span>
+        <img class="miniatura" src="img/Tortilla.png" alt="" aria-hidden="true">
+        <h2>Tortilla de patatas</h2>
+        <div class="meta"><span class="corazones" role="img" aria-label="Dificultad: 2 de 3"><img src="img/corazon.svg" alt=""><img src="img/corazon.svg" alt=""><img src="img/corazon-vacio.svg" alt=""></span><span>⏱ 45 min</span></div>
+      </a>
+      <a class="receta jf" href="recetas/juanfran-arroz-cocido.html" data-sonido>
+        <span class="etiqueta">P1 · JuanFran</span>
+        <img class="miniatura" src="img/Olla.png" alt="" aria-hidden="true">
+        <h2>Arroz cocido</h2>
+        <div class="meta"><span class="corazones" role="img" aria-label="Dificultad: 1 de 3"><img src="img/corazon.svg" alt=""><img src="img/corazon-vacio.svg" alt=""><img src="img/corazon-vacio.svg" alt=""></span><span>⏱ 30 min</span></div>
+      </a>
+      <a class="receta josi" href="recetas/josi-banana-bread.html" data-sonido>
+        <span class="etiqueta">P2 · Josi</span>
+        <img class="miniatura" src="img/Chocolate.png" alt="" aria-hidden="true">
+        <h2>Banana bread</h2>
+        <div class="meta"><span class="corazones" role="img" aria-label="Dificultad: 1 de 3"><img src="img/corazon.svg" alt=""><img src="img/corazon-vacio.svg" alt=""><img src="img/corazon-vacio.svg" alt=""></span><span>⏱ 50 min</span></div>
+      </a>
+      <div class="receta bloqueada jf" aria-label="Receta bloqueada: Boniato">
+        <span class="etiqueta">P1 · JuanFran</span>
+        <img class="miniatura" src="img/Boniato_.png" alt="" aria-hidden="true">
+        <h2>🔒 Boniato</h2>
+        <div class="meta"><span>Próximamente</span></div>
+      </div>
+      <div class="receta bloqueada jf" aria-label="Receta bloqueada: Tarta de queso">
+        <span class="etiqueta">P1 · JuanFran</span>
+        <img class="miniatura" src="img/Tartas.png" alt="" aria-hidden="true">
+        <h2>🔒 Tarta de queso</h2>
+        <div class="meta"><span>Próximamente</span></div>
+      </div>
+      <div class="receta bloqueada josi" aria-label="Receta bloqueada: Crema de calabaza">
+        <span class="etiqueta">P2 · Josi</span>
+        <img class="miniatura" src="img/Calabaza.png" alt="" aria-hidden="true">
+        <h2>🔒 Crema de calabaza</h2>
+        <div class="meta"><span>Próximamente</span></div>
+      </div>
+      <div class="receta bloqueada josi" aria-label="Receta bloqueada: Galletas con pepitas de chocolate">
+        <span class="etiqueta">P2 · Josi</span>
+        <img class="miniatura" src="img/Chocolate.png" alt="" aria-hidden="true">
+        <h2>🔒 Galletas con pepitas de chocolate</h2>
+        <div class="meta"><span>Próximamente</span></div>
+      </div>
+      <div class="receta bloqueada josi" aria-label="Receta bloqueada: Galletas con formas">
+        <span class="etiqueta">P2 · Josi</span>
+        <img class="miniatura" src="img/Harina.png" alt="" aria-hidden="true">
+        <h2>🔒 Galletas con formas</h2>
+        <div class="meta"><span>Próximamente</span></div>
+      </div>
+      <div class="receta bloqueada josi" aria-label="Receta bloqueada: Lentejas">
+        <span class="etiqueta">P2 · Josi</span>
+        <img class="miniatura" src="img/Olla.png" alt="" aria-hidden="true">
+        <h2>🔒 Lentejas</h2>
+        <div class="meta"><span>Próximamente</span></div>
+      </div>
+      <div class="receta bloqueada josi" aria-label="Receta bloqueada: Asado de pescado">
+        <span class="etiqueta">P2 · Josi</span>
+        <img class="miniatura" src="img/Limones.png" alt="" aria-hidden="true">
+        <h2>🔒 Asado de pescado</h2>
+        <div class="meta"><span>Próximamente</span></div>
+      </div>
+    </div>
+    <p class="consigna-mini"><a href="juanfran.html">Recetario de JuanFran</a> · <a href="josi.html">Recetario de Josi</a></p>
+    <a class="volver" href="index.html">◀ Volver al inicio</a>
+  </main>
+</div>
+<p class="pie">Hecho con ♥ para JuanFran · Hungry Heroes</p>
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hungry Heroes</title>
+<link rel="icon" href="img/corazon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="portada">
+<div class="ventana">
+  <header class="barra">
+    <div class="vidas" aria-hidden="true"><img src="img/corazon.svg" alt=""><img src="img/corazon.svg" alt=""><img src="img/corazon-vacio.svg" alt=""></div>
+    <nav aria-label="Principal">
+      <a href="index.html" aria-current="page">Inicio</a>
+      <a href="recetas.html">Recetas</a>
+      <a href="sobre-nosotros.html">Sobre nosotros</a>
+      <button id="mute" type="button" aria-label="Silenciar">🔊</button>
+    </nav>
+  </header>
+  <main class="papel">
+    <img class="deco e" src="img/Olla.png" alt="" aria-hidden="true"><img class="deco f" src="img/sarten.png" alt="" aria-hidden="true">
+    <img class="deco c" src="img/Espadas.png" alt="" aria-hidden="true"><img class="deco d" src="img/Espada.png" alt="" aria-hidden="true">
+    
+
+    <div class="cartel">
+      <small>JuanFran &amp; Josi,</small>
+      <h1>Hungry Heroes</h1>
+    </div>
+
+    <p class="consigna" id="luchadores">Choose your fighter:</p>
+    <div class="luchadores">
+      <a class="luchador p1" href="juanfran.html" data-sonido>
+        <img src="img/avatar_juanfran.png" alt="Avatar de JuanFran vestido de héroe verde" width="128" height="128">
+        <span class="jugador">Player 1</span><span class="nombre">JuanFran</span>
+      </a>
+      <a class="luchador p2" href="josi.html" data-sonido>
+        <img src="img/avatar_josi.png" alt="Avatar de Josi con lazo morado" width="128" height="128">
+        <span class="jugador">Player 2</span><span class="nombre">Josi</span>
+      </a>
+    </div>
+  </main>
+</div>
+<p class="pie">Hecho con ♥ para JuanFran · Hungry Heroes</p>
+<script src="js/main.js"></script>
+</body>
+</html>
